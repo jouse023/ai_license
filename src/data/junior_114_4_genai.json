@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "question": "在大型語言模型（LLM）的訓練過程中，下列哪一種技術主要用於使其回答更符合人類偏好？",
+    "options": [
+      "A. 預訓練 (Pre-training)",
+      "B. 監督式微調 (Supervised Fine-Tuning, SFT)",
+      "C. 基於人類回饋的強化學習 (RLHF)",
+      "D. 詞嵌入 (Word Embedding)"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 2,
+    "question": "下列哪一個不是常見的生成式 AI 模型架構或技術？",
+    "options": [
+      "A. Transformer",
+      "B. GAN (Generative Adversarial Network)",
+      "C. Diffusion Model",
+      "D. K-Means Clustering"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": 3,
+    "question": "關於提示工程（Prompt Engineering），下列敘述何者正確？",
+    "options": [
+      "A. 提示詞越短，模型生成的結果一定越準確。",
+      "B. 提供範例（Few-shot prompting）通常能提升模型在特定任務上的表現。",
+      "C. 提示工程只能應用於文字生成，無法用於圖像生成。",
+      "D. 模型參數越大，就不需要進行任何提示工程。"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 4,
+    "question": "檢索增強生成（RAG, Retrieval-Augmented Generation）的主要目的是什麼？",
+    "options": [
+      "A. 減少模型的訓練時間",
+      "B. 讓模型能夠存取外部知識庫，減少幻覺（Hallucination）並提供最新資訊",
+      "C. 自動化標註大量訓練數據",
+      "D. 將文字轉換為高品質的圖像"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 5,
+    "question": "使用生成式 AI 撰寫程式碼時，下列哪一項做法最能確保軟體品質與安全性？",
+    "options": [
+      "A. 直接將生成的程式碼複製貼上至正式環境執行",
+      "B. 完全依賴 AI 進行程式碼審查 (Code Review)",
+      "C. 開發者需理解生成的程式碼，並進行測試與安全漏洞掃描",
+      "D. 禁止在任何開發環節使用生成式 AI"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 6,
+    "question": "關於擴散模型（Diffusion Model）的運作原理，下列敘述何者最為精確？",
+    "options": [
+      "A. 透過兩個神經網路（生成器與判別器）相互競爭來生成資料。",
+      "B. 學習逐步將隨機雜訊加入數據，再學習反向去除雜訊以生成數據。",
+      "C. 利用注意力機制（Attention Mechanism）預測序列中的下一個詞。",
+      "D. 將高維度資料壓縮至低維度潛在空間，再進行解碼重建。"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 7,
+    "question": "下列何種技術最適合用於解決大型語言模型（LLM）「忘記」過去對話脈絡的問題？",
+    "options": [
+      "A. 增加模型的詞彙表大小 (Vocabulary Size)",
+      "B. 使用向量資料庫 (Vector Database) 儲存並檢索歷史對話紀錄",
+      "C. 提高模型的學習率 (Learning Rate)",
+      "D. 使用更多未標註的語料進行預訓練"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 8,
+    "question": "在評估生成式 AI 模型的表現時，下列哪一個指標最不適合用來衡量「文字生成」的品質？",
+    "options": [
+      "A. BLEU",
+      "B. ROUGE",
+      "C. FID (Fréchet Inception Distance)",
+      "D. Perplexity"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 9,
+    "question": "下列何者是零樣本提示（Zero-shot Prompting）的例子？",
+    "options": [
+      "A. 給予模型三篇新聞及其摘要，然後要求它摘要第四篇新聞。",
+      "B. 直接要求模型：「將這段英文翻譯成中文：'Hello World'」，不提供任何範例。",
+      "C. 在提示詞中加入詳細的步驟說明，引導模型逐步思考。",
+      "D. 提供一個錯誤的回答，要求模型修正。"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 10,
+    "question": "企業導入生成式 AI 時，首要考量的風險管理措施應包含下列何者？",
+    "options": [
+      "A. 確保所有員工的個人資料都輸入至模型中以達到高度客製化。",
+      "B. 建立資料隱私與機密資訊保護的規範，避免將敏感資料輸入至公共模型。",
+      "C. 完全關閉企業內部防火牆以加速模型存取速度。",
+      "D. 解雇所有初階內容創作者，完全由 AI 取代。"
+    ],
+    "answer": "B"
+  }
+]

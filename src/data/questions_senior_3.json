@@ -1,0 +1,442 @@
+[
+  {
+    "id": 1,
+    "question": "若欲描述隨機變數在連續範圍內取值的機率分佈，最適合使用下列哪一種函數？",
+    "options": [
+      "A. 機率質量函數（PMF）",
+      "B. 條件機率",
+      "C. 機率密度函數（PDF）",
+      "D. 累積分佈函數（CDF）"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 2,
+    "question": "若一個隨機變數服從伯努利分佈（Bernoulli Distribution），則該變數可能取值為下列哪一組？",
+    "options": [
+      "A. 任何實數",
+      "B. 0 或 1",
+      "C. 正整數",
+      "D. 任意整數"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 3,
+    "question": "在主成分分析（PCA）中，常使用哪一種矩陣分解技術來找出資料的主軸方向？",
+    "options": [
+      "A. 矩陣求逆",
+      "B. 矩陣轉置",
+      "C. 特徵值分解",
+      "D. 條件機率分解"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 4,
+    "question": "若想將高維資料映射至較低維度空間，同時保留資料的主要變異，常用下列哪一種方法？",
+    "options": [
+      "A. 邊際機率估計",
+      "B. 矩陣轉置",
+      "C. 主成分分析",
+      "D. 累積機率計算"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 5,
+    "question": "在梯度下降（Gradient Descent）中，「梯度」代表下列哪一項？",
+    "options": [
+      "A. 資料點個數",
+      "B. 模型精確度",
+      "C. 損失函數對參數的偏微分",
+      "D. 模型計算速度"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 6,
+    "question": "在進行假設檢定時，顯著水準（α）表示什麼？",
+    "options": [
+      "A. 平均值的大小",
+      "B. 模型運算速度",
+      "C. 拒絕虛無假設時所容許的型一錯誤機率",
+      "D. 資料筆數多少"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 7,
+    "question": "若資料集中存在極端值，以下哪一種集中趨勢指標較不受影響？",
+    "options": [
+      "A. 平均數",
+      "B. 變異數",
+      "C. 標準差",
+      "D. 中位數"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": 8,
+    "question": "以下哪一種優化方法會累積每個參數的歷史梯度大小，以調整學習率？",
+    "options": [
+      "A. Momentum",
+      "B. Adagrad",
+      "C. SGD",
+      "D. Batch Normalization"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 9,
+    "question": "當深度學習模型在訓練時出現梯度爆炸現象，應優先採用哪種技術加以處理？",
+    "options": [
+      "A. 增大學習率",
+      "B. 梯度裁剪（Gradient Clipping）",
+      "C. 減少資料量",
+      "D. 刪除輸入特徵"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 10,
+    "question": "邏輯迴歸（Logistic Regression）模型在處理二元分類問題時，通常假設目標變數服從哪種分佈？",
+    "options": [
+      "A. 常態分佈",
+      "B. 均勻分佈",
+      "C. 伯努利分佈",
+      "D. 泊松分佈"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 11,
+    "question": "機器學習（Machine Learning）中，若輸入資料沒有標註，欲探索潛在的群組或模式，應屬於哪種學習類型？",
+    "options": [
+      "A. 監督式學習（Supervised Learning）",
+      "B. 半監督式學習（Semi-supervised Learning）",
+      "C. 非監督式學習（Unsupervised Learning）",
+      "D. 強化式學習（Reinforcement Learning）"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 12,
+    "question": "在監督式學習中，當模型要預測一個連續數值時，這種任務稱為什麼？",
+    "options": [
+      "A. 分類（Classification）",
+      "B. 迴歸（Regression）",
+      "C. 聚類（Clustering）",
+      "D. 降維（Dimensionality Reduction）"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 13,
+    "question": "在深度學習中，用於學習資料中局部特徵的網路架構通常是什麼？",
+    "options": [
+      "A. 循環神經網路（Recurrent Neural Network, RNN）",
+      "B. 決策樹（Decision Tree）",
+      "C. 卷積神經網路（Convolutional Neural Network, CNN）",
+      "D. 隨機森林（Random Forest）"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 14,
+    "question": "支援向量機（Support Vector Machine, SVM）若用於迴歸問題，稱為什麼？",
+    "options": [
+      "A. Logistic Regression",
+      "B. Decision Tree Regression",
+      "C. Random Forest",
+      "D. Support Vector Regression"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": 15,
+    "question": "機器學習模型若過度學習訓練資料中的雜訊，導致泛化能力下降，此現象稱為什麼？",
+    "options": [
+      "A. 欠擬合（Underfitting）",
+      "B. 過擬合（Overfitting）",
+      "C. 特徵縮放（Feature Scaling）",
+      "D. 梯度爆炸（Gradient Explosion）"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 16,
+    "question": "在深度學習中，哪一個是為了引入非線性，使神經網路能學習複雜模式的元件？",
+    "options": [
+      "A. 損失函數（Loss Function）",
+      "B. 激活函數（Activation Function）",
+      "C. 隱藏層（Hidden Layer）",
+      "D. 梯度下降（Gradient Descent）"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 17,
+    "question": "若想在機器學習中降低模型過度擬合風險，可採用哪種方法？",
+    "options": [
+      "A. 提高學習率",
+      "B. 減少資料量",
+      "C. 正則化（Regularization）",
+      "D. 隨機刪除特徵"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 18,
+    "question": "在深度學習模型的訓練過程中，計算模型輸出與實際值差距的函數稱為什麼？",
+    "options": [
+      "A. 激活函數（Activation Function）",
+      "B. 池化函數（Pooling Function）",
+      "C. 損失函數（Loss Function）",
+      "D. 梯度函數（Gradient Function）"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 19,
+    "question": "Transformer 模型中用來捕捉輸入序列不同位置間依賴關係的核心機制是什麼？",
+    "options": [
+      "A. 池化機制（Pooling）",
+      "B. 注意力機制（Attention）",
+      "C. 決策樹分支",
+      "D. 激活函數（Activation Function）"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 20,
+    "question": "在決策樹模型中，用於判斷分裂效果好壞的指標，常見的是下列哪一種？",
+    "options": [
+      "A. 機率密度函數（Probability Density Function）",
+      "B. 均方根誤差（Root Mean Squared Error）",
+      "C. 基尼不純度（Gini Impurity）",
+      "D. 卷積核大小（Kernel Size）"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 21,
+    "question": "在進行 AI 建模前，進行「資料標註」的主要目的是？",
+    "options": [
+      "A. 減少資料容量",
+      "B. 強化系統安全性",
+      "C. 讓模型能夠辨識輸入與目標之間的對應關係",
+      "D. 提升資料儲存速度"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 22,
+    "question": "在特徵工程中，進行特徵標準化（如 Z-score 標準化）的主要目的是？",
+    "options": [
+      "A. 增加欄位數量",
+      "B. 提升資料壓縮效率",
+      "C. 將特徵縮放至相同尺度，利於模型學習",
+      "D. 將文字轉換為向量"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 23,
+    "question": "若某企業的目標是預測顧客是否會流失，最適合選用下列哪一種模型任務？",
+    "options": [
+      "A. 分類任務",
+      "B. 迴歸任務",
+      "C. 生成任務",
+      "D. 分群任務"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 24,
+    "question": "關於模型選擇，下列哪一項敘述較為正確？",
+    "options": [
+      "A. 模型越複雜越好",
+      "B. 模型應優先考慮開發成本與可部署性",
+      "C. 只要準確率高就不需考慮其他指標",
+      "D. 模型無須考慮資料量大小"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 25,
+    "question": "下列哪一種資料前處理技術主要用來處理缺失值？",
+    "options": [
+      "A. 資料增強",
+      "B. 標準化",
+      "C. 插補法",
+      "D. 降維"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 26,
+    "question": "在設計 AI 應用系統架構時，使用容器技術（如 Docker）的主要優點為？",
+    "options": [
+      "A. 加快資料標註速度",
+      "B. 提升 API 回應速度",
+      "C. 促進模型跨平台部署與環境一致性",
+      "D. 減少模型所需參數量"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 27,
+    "question": "MLOps 的主要目的為何？",
+    "options": [
+      "A. 壓縮模型參數",
+      "B. 簡化使用者介面設計",
+      "C. 實現 AI 模型的自動化開發、部署與持續維運流程",
+      "D. 將 AI 模型嵌入硬體晶片"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 28,
+    "question": "在邊緣運算架構中，AI 模型的推論通常會發生在哪裡？",
+    "options": [
+      "A. 雲端 GPU 伺服器",
+      "B. 終端裝置本地端",
+      "C. 資料標註平台",
+      "D. 資料儲存庫"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 29,
+    "question": "持續監控部署後 AI 模型效能的主要目的為何？",
+    "options": [
+      "A. 減少資料備份空間",
+      "B. 提升 UI 使用效率",
+      "C. 偵測模型概念漂移與效能下降",
+      "D. 強化模型壓縮效果"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 30,
+    "question": "在 AI 系統整合過程中，為確保模型可與業務流程無縫對接，通常需要哪種角色協作？",
+    "options": [
+      "A. 社群經營人員",
+      "B. 資料標註員",
+      "C. 產品經理與工程人員",
+      "D. 硬體維修技術員"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 31,
+    "question": "在個人資料保護法規的框架下，下列哪一組資訊單獨使用時，最明確地被歸類為「直接識別個人身份資訊（Directly Identifiable Information, PII）」？",
+    "options": [
+      "A. 出生日期、郵遞區號、職業",
+      "B. 網站 Cookie ID、設備 IP 位址、地理定位資訊",
+      "C. 姓名、電子郵件地址、身分證字號",
+      "D. 網路行為模式、匿名化統計數據、加密後的密碼雜湊值"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 32,
+    "question": "以下哪一種資料處理方式屬於「隨機擾動（Noise Injection）」？",
+    "options": [
+      "A. 把姓名改成代號",
+      "B. 將薪資加入隨機誤差",
+      "C. 將地址改成縣市級別",
+      "D. 以星號遮蔽身分證號"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 33,
+    "question": "在 AI 偏見治理中，對不同群體調整模型預測閾值，屬於哪一種偏見修正方法？",
+    "options": [
+      "A. 資料泛化",
+      "B. 結果門檻調整",
+      "C. 模型剪枝",
+      "D. 資料增強"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 34,
+    "question": "若企業想確保 AI 模型在不同群體間「真正該被選擇者」皆有同等機會被正確預測，應採用哪一個公平性指標？",
+    "options": [
+      "A. Equal Opportunity",
+      "B. Demographic Parity",
+      "C. K-Anonymity",
+      "D. T-Closeness"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 35,
+    "question": "若企業欲在 AI 專案中降低敏感特徵（如性別）的影響，可以採取哪種模型內部處理方式？",
+    "options": [
+      "A. 對抗式去偏模型",
+      "B. 模型蒸餾",
+      "C. 雜湊處理",
+      "D. 結果門檻調整"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 36,
+    "question": "若資料集中存在群體樣本數不均，造成模型偏向多數群體，適合採用哪種技術？",
+    "options": [
+      "A. 權重初始化",
+      "B. 權重衰減",
+      "C. 類別重加權",
+      "D. 全量訓練"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 37,
+    "question": "T-接近性（T-Closeness）技術主要是為了降低什麼風險？",
+    "options": [
+      "A. 機率分佈差異造成的識別風險",
+      "B. 資料重複風險",
+      "C. 訓練時間過長",
+      "D. 演算法震盪問題"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 38,
+    "question": "在 AI 公平性治理中，企業應建立什麼跨部門組織，確保公平性納入日常決策流程？",
+    "options": [
+      "A. 模型剪枝委員會",
+      "B. AI 蒸餾中心",
+      "C. 公平性審查委員會",
+      "D. 隨機抽樣團隊"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 39,
+    "question": "若企業欲降低 AI 模型因少數群體樣本過少而造成的過擬合風險，可以採用哪種資料增強方法？",
+    "options": [
+      "A. SMOTE",
+      "B. Softmax",
+      "C. Momentum",
+      "D. Dropout"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 40,
+    "question": "下列哪一項不是常見的隱私保護基礎技術？",
+    "options": [
+      "A. 遮蔽（Masking）",
+      "B. 泛化（Generalization）",
+      "C. 知識蒸餾（Knowledge Distillation）",
+      "D. 分桶（Bucketing）"
+    ],
+    "answer": "C"
+  }
+]

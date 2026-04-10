@@ -1,65 +1,65 @@
-import Image from "next/image";
+import Link from 'next/link';
 
 export default function Home() {
+  const quizzes = [
+    {
+      id: 'junior_sample',
+      title: 'iPAS AI 應用規劃師 初級 - 考試樣題 (114年9月版)',
+      description: '包含初級能力鑑定的綜合樣題。',
+    },
+    {
+      id: 'junior_114_4_genai',
+      title: 'iPAS AI 應用規劃師 初級 - 114年第四梯次：生成式 AI 應用與規劃',
+      description: '114年第四梯次當次試題：生成式 AI 應用與規劃。',
+    },
+    {
+      id: 'senior_sample',
+      title: 'iPAS AI 應用規劃師 中級 - 考試樣題 (114年9月版)',
+      description: '包含中級能力鑑定的綜合樣題。',
+    },
+    {
+      id: 'senior_114_2_tech',
+      title: 'iPAS AI 應用規劃師 中級 - 114年第二梯次：人工智慧技術應用與規劃',
+      description: '114年第二梯次當次試題：第一科 人工智慧技術應用與規劃。',
+    },
+    {
+      id: 'senior_114_2_bigdata',
+      title: 'iPAS AI 應用規劃師 中級 - 114年第二梯次：大數據處理分析與應用',
+      description: '114年第二梯次當次試題：第二科 大數據處理分析與應用。',
+    },
+    {
+      id: 'senior_114_2_ml',
+      title: 'iPAS AI 應用規劃師 中級 - 114年第二梯次：機器學習技術與應用',
+      description: '114年第二梯次當次試題：第三科 機器學習技術與應用。',
+    },
+  ];
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="min-h-screen bg-gray-50 flex flex-col items-center py-12 px-4 sm:px-6 lg:px-8">
+      <div className="max-w-3xl w-full">
+        <div className="mb-12 text-center">
+          <h1 className="text-4xl font-extrabold text-gray-900 mb-4">iPAS AI 應用規劃師<br/>測驗練習平台</h1>
+          <p className="text-lg text-gray-600">請選擇您想要練習的測驗項目</p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="grid gap-6 md:grid-cols-1">
+          {quizzes.map((quiz) => (
+            <Link key={quiz.id} href={`/quiz/${quiz.id}`} className="block group">
+              <div className="bg-white p-8 rounded-2xl shadow-md border border-gray-100 transition-all duration-200 hover:shadow-xl hover:border-blue-300">
+                <div className="flex items-center justify-between mb-4">
+                  <h2 className="text-2xl font-bold text-gray-800 group-hover:text-blue-600 transition-colors">
+                    {quiz.title}
+                  </h2>
+                  <svg className="w-6 h-6 text-gray-400 group-hover:text-blue-600 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+                <p className="text-gray-600 text-lg">
+                  {quiz.description}
+                </p>
+              </div>
+            </Link>
+          ))}
         </div>
-      </main>
+      </div>
     </div>
   );
 }
